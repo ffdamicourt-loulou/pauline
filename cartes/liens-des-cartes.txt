@@ -23,3 +23,9 @@ Note : l'aperçu HTML de GitHub neutralise les scripts. La carte statique (SVG i
 directement ; pour les versions LOD et fin (interactives), utiliser le lien "Telecharger",
 puis ouvrir le fichier localement : chaque page contient en haut a droite le panneau noir
 avec le nom du fichier et le bouton "Telecharger".
+
+BACKUP ZIP (archive complete de la version du 30/11/2026, 50,9 Mo, test d'integrite OK) :
+- Volume partage : /mnt/vibefs/uploads/prisme-v10-monde-142pays-backup-2026-11-30.zip
+- GitHub (bouton Telecharger) : https://github.com/ffdamicourt-loulou/pauline/blob/vibe/cartes-monde-142pays-10727f/cartes/prisme-v10-monde-142pays-backup-2026-11-30.zip
+- GitHub (raw) : https://raw.githubusercontent.com/ffdamicourt-loulou/pauline/vibe/cartes-monde-142pays-10727f/cartes/prisme-v10-monde-142pays-backup-2026-11-30.zip
+Contenu : dossier prisme-v10-monde-142pays/ = 3 cartes HTML + index.html + lanceurs serveur + LISEZMOI.txt + liens + POINT-DE-REPRISE.md + REPORT.json + scripts de regeneration.

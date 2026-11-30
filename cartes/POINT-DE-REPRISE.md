@@ -29,3 +29,6 @@
 - `/mnt/vibefs/uploads/serve-cartes/` → `lancer-serveur.bat` → `http://127.0.0.1:8765/` (loopback uniquement, rien d'exposé)
 - Ou double-clic direct sur un `.html` (fichiers autonomes, rollover OK aussi en `file://`)
 - Ou GitHub : branche `pauline` ci-dessus → `cartes/` → bouton **Télécharger** / lien raw
+
+## Mise a jour 30/11 ~07:15 : backup ZIP
+Archive ZIP de la derniere version : `/mnt/vibefs/uploads/prisme-v10-monde-142pays-backup-2026-11-30.zip` (50,9 Mo, integrite verifiee), aussi pousse dans `cartes/` de la branche pauline (bouton Telecharger GitHub) et copie dans `serve-cartes/`.
